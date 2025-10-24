@@ -1,0 +1,93 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUP-page</title>
+    <link rel="stylesheet" href="stylesss.css">
+    <style>
+        body{
+            display: flex;
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+            min-height: 100vh; /* At least the height of the viewport */
+            margin: 0; /* Remove default margin */
+        }
+        label{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 28;
+        }
+
+        .signupdet{
+            display: flex;
+            justify-content: center; /* Horizontal */
+            align-items: center; /* Vertical */
+            position: absolute;
+            background-color:;
+            flex-direction: column;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .forgot{
+            color: blue;
+            display: block;
+            position: absolute;
+            bottom: -5px; 
+            left: -5;
+            padding-left: 20px; 
+            padding-bottom: 10px; 
+            font-size: 0.9em;
+        }
+        .remember{
+            color: blue;
+            display: block;
+            position: absolute;
+            bottom: -5px; 
+            right: 5;
+            padding-left: 20px; 
+            padding-bottom: 10px; 
+            font-size: 0.9em;
+        }
+        .logo{
+            display: flex;
+            justify-content: center; /* Horizontal */
+            align-items: center; /* Vertical */
+            position: absolute;
+            background-color: ;
+            flex-direction: column;
+            left: 50%;
+            top: 15%;
+            transform: translate(-50%, -50%);
+        }
+        input{
+            margin-bottom: 2px;
+        }
+    </style>
+</head>
+<body>
+   <div class="login-container">
+        <div class="signupdet">
+            <label for="name">Name: </label><br>
+            <input type="text" name="name" id="name" placeholder="Username">
+            <label for="pass">Passowrd:</label>
+            <input type="password" name="pass" id="pass" placeholder="Passowrd">
+            <input type="button" name="signin" id="signin" value="Sign in" style="margin-top: 2px;" >
+            <a href="signuppage.html">
+                <input type="button" name="signup" id="signup" value="Sign up" >
+            </a>
+        </div>
+        <div class="forgot">
+            <input type="checkbox" name="forgot" style="size: 90%;">
+            <label for="forgot" style="font-size: 90%;"><a href="">Forgot Passowrd</a></label>
+        </div>  
+        <div class="remember">
+            
+            <label for="remember" style="font-size: 90%;"><a href="">Remember details</a></label>
+            <input type="checkbox" name="remember" style="size: 90%;">
+        </div>
+        <div class="logo">
+            <h2>Wear it up</h2>
+        </div>
+   </div>
+</body>
+</html>
